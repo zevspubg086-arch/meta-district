@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zevspubg086-arch.github.io/meta-district/sitemap.xml

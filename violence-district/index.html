@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>META DISTRICT — перки и билды Violence District (Район насилия)</title>
+  <meta name="description" content="META DISTRICT — база знаний по Violence District (Район насилия) в Roblox: все 90 перков выживших и убийц, личные перки 9 маньяков, значения по тирам, тир-лист S–D, 10 сборок выживших, 45 билдов маньяков, ИИ-подборщик и конструктор своих билдов." />
+  <meta name="theme-color" content="#08070b" />
+  <meta property="og:site_name" content="META DISTRICT" />
+  <meta property="og:title" content="META DISTRICT — перки и билды Violence District (Район насилия)" />
+  <meta property="og:description" content="META DISTRICT: 46 перков выживших, 17 общих перков убийц и 27 личных перков маньяков, значения по тирам, рейтинги, 10 сборок выживших, 45 билдов маньяков, ИИ-подборщик и конструктор билдов." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff2e63'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b0910'/%3E%3Cpath d='M18 45 32 16l14 29-14-8z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M16 3 29 28 16 22 3 28Z" fill="url(#brandGrad)"/><defs><linearGradient id="brandGrad" x1="3" y1="3" x2="29" y2="28"><stop stop-color="#ff2e63"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs></svg>
+      </span>
+      <span class="brand-text">META <b>DISTRICT</b></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#perks">Перки</a>
+      <a href="#tiers">Тир-лист</a>
+      <a href="#ai">ИИ-подбор</a>
+      <a href="#builder">Конструктор</a>
+      <a href="#builds">Сборки</a>
+      <a href="#killers">Убийцы</a>
+      <a href="#changelog">Патчи</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="fav-jump" id="favJump" type="button" title="Показать избранные перки">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20.5S3.5 15.4 3.5 9.4A4.6 4.6 0 0 1 12 6.9a4.6 4.6 0 0 1 8.5 2.5c0 6-8.5 11.1-8.5 11.1Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        <span class="fav-jump-count" id="favJumpCount">0</span>
+      </button>
+      <a class="btn btn-ghost header-cta" href="#perks">Смотреть перки</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Violence District · Roblox · <span id="lastUpdate">обновлено в 2026</span>
+          </p>
+          <h1 class="hero-title reveal">
+            META<br />
+            <span class="grad-text">DISTRICT</span>
+          </h1>
+          <p class="hero-sub reveal">
+            База знаний по <b>Violence District</b>: полный каталог <b>90 перков</b>,
+            общие перки выживших и убийц, личные перки всех 9 маньяков, значения
+            по тирам, честный рейтинг S–D, 10 сборок выживших, 45 билдов маньяков,
+            ИИ-подборщик и конструктор своих билдов.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#perks">
+              Открыть каталог
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#tiers">Тир-лист S–D</a>
+            <a class="btn btn-ghost" href="#ai">ИИ-подбор билда</a>
+            <a class="btn btn-ghost" href="#builder">Свой билд</a>
+          </div>
+          <div class="hero-note reveal">
+            <span class="mini-ico">i</span>
+            Неофициальный сайт. Цифры могут меняться после обновлений игры.
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="art-ring"></div>
+          <div class="art-core">
+            <svg viewBox="0 0 120 120" fill="none">
+              <path d="M60 8 110 104 60 82 10 104Z" fill="url(#heroGrad)" opacity=".95"/>
+              <path d="M60 8 110 104 60 82 10 104Z" stroke="rgba(255,255,255,.25)" stroke-width="1"/>
+              <defs>
+                <linearGradient id="heroGrad" x1="10" y1="8" x2="110" y2="104">
+                  <stop stop-color="#ff2e63"/><stop offset="1" stop-color="#8b5cf6"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="art-chip chip-1"><b>46</b><span>выживших</span></div>
+          <div class="art-chip chip-2"><b>44</b><span>убийц</span></div>
+          <div class="art-chip chip-3"><b>3</b><span>тира</span></div>
+          <div class="art-tag">VD // PERKS</div>
+        </div>
+      </div>
+
+      <div class="stat-strip reveal" id="statStrip">
+        <div class="stat"><b data-count="90">0</b><span>всего перков</span></div>
+        <div class="stat"><b data-count="46">0</b><span>для выживших</span></div>
+        <div class="stat"><b data-count="44">0</b><span>для убийц</span></div>
+        <div class="stat"><b data-count="9">0</b><span>маньяков в игре</span></div>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section class="section" id="perks">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Каталог</p>
+          <h2>Все перки <span class="grad-text">Violence District</span></h2>
+        </div>
+        <p class="section-lead">
+          Фильтруй по стороне, категории, тиру и маньяку-владельцу. Нажми на карточку,
+          чтобы увидеть полное описание и цитату.
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" placeholder="Поиск: лечение, окно, аура…" autocomplete="off" aria-label="Поиск по перкам" />
+          <button class="search-clear" id="searchClear" type="button" aria-label="Очистить поиск" hidden>×</button>
+          <kbd>/</kbd>
+        </div>
+
+        <div class="seg" id="sideFilter" role="group" aria-label="Сторона">
+          <button class="seg-btn is-active" data-side="all" type="button">Все <span>90</span></button>
+          <button class="seg-btn" data-side="survivor" type="button">Выжившие <span>46</span></button>
+          <button class="seg-btn" data-side="killer" type="button">Убийцы <span>44</span></button>
+        </div>
+
+        <label class="select-wrap">
+          <span>Сортировка</span>
+          <select id="sortSelect">
+            <option value="tier">По тиру</option>
+            <option value="name">По названию</option>
+            <option value="category">По категории</option>
+            <option value="side">Сторона</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="chips-row" id="catRow">
+        <span class="chips-label">Категория</span>
+        <div class="chips" id="catChips"></div>
+      </div>
+
+      <div class="chips-row owner-row" id="ownerRow" hidden>
+        <span class="chips-label">Маньяк</span>
+        <div class="chips" id="ownerChips"></div>
+      </div>
+
+      <div class="chips-row">
+        <span class="chips-label">Тир</span>
+        <div class="chips" id="tierChips"></div>
+        <div class="tier-focus" id="tierFocus" role="group" aria-label="Уровень значений">
+          <span class="chips-label">Значения</span>
+          <button class="tf-btn tf-yellow" data-focus="0" type="button" title="Жёлтый тир">Ж</button>
+          <button class="tf-btn tf-green" data-focus="1" type="button" title="Зелёный тир">З</button>
+          <button class="tf-btn tf-red is-active" data-focus="2" type="button" title="Красный тир">К</button>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <p id="resultsText">Найдено 90 перков</p>
+        <div class="results-actions">
+          <button class="link-btn" id="resetFilters" type="button" hidden>Сбросить фильтры</button>
+          <button class="link-btn" id="randomPerk" type="button">Случайный перк</button>
+        </div>
+      </div>
+
+      <div class="perk-grid" id="perkGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <span class="empty-ico">🔍</span>
+        <h3>Ничего не найдено</h3>
+        <p>Попробуй другой запрос или сбрось фильтры.</p>
+        <button class="btn btn-primary" id="emptyReset" type="button">Сбросить всё</button>
+      </div>
+    </section>
+
+    <!-- TIER LIST -->
+    <section class="section section-alt" id="tiers">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Рейтинг</p>
+          <h2>Тир-лист <span class="grad-text">S–D</span></h2>
+        </div>
+        <p class="section-lead">
+          Оценка редакции на основе гайдов сообщества и реальной пользы перка.
+          Нажми на любой чип, чтобы открыть перк.
+        </p>
+      </div>
+
+      <div class="tier-legend">
+        <span>Клик по перку — подробности</span>
+        <span class="legend-dot survivor"></span><span>выживший</span>
+        <span class="legend-dot killer"></span><span>убийца</span>
+      </div>
+
+      <div class="tier-list" id="tierList"></div>
+    </section>
+
+    <!-- AI BUILDER -->
+    <section class="section section-alt" id="ai">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">ИИ-подбор</p>
+          <h2>Билд <span class="grad-text">по запросу</span></h2>
+        </div>
+        <p class="section-lead">
+          Опиши, кого и как хочешь играть. Генератор разберёт запрос, найдёт маньяка
+          или архетип и соберёт сборку только из реальных перков и предметов сайта.
+        </p>
+      </div>
+
+      <div class="ai-panel">
+        <form class="ai-form" id="aiForm">
+          <label class="ai-label" for="aiQuery">Запрос к ИИ-подборщику</label>
+          <div class="ai-input-row">
+            <input class="ai-input" id="aiQuery" type="text" autocomplete="off"
+              placeholder="Например: 3 билда для выживших на лупинг" />
+            <button class="btn btn-primary" type="submit">
+              Собрать
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="ai-chips" id="aiChips">
+            <button class="ai-chip" type="button" data-query="3 билда для выживших">3 билда для выживших</button>
+            <button class="ai-chip" type="button" data-query="билд на Слэшера">Билд на Слэшера</button>
+            <button class="ai-chip" type="button" data-query="Мясник анти-хил">Мясник · анти-хил</button>
+            <button class="ai-chip" type="button" data-query="лупер с кинжалом">Лупер с кинжалом</button>
+            <button class="ai-chip" type="button" data-query="генрашер с трекером">Генрашер с трекером</button>
+            <button class="ai-chip" type="button" data-query="медик для пати">Медик для пати</button>
+            <button class="ai-chip" type="button" data-query="билд с Great Collapse">Билд с Great Collapse</button>
+            <button class="ai-chip" type="button" data-query="3 билда для маньяков">3 билда для маньяков</button>
+          </div>
+          <p class="ai-hint">
+            Понимает маньяка, роль, предмет, перк и количество. Например:
+            «билд на Мясника анти-хил», «2 сборки на лупера с кинжалом»,
+            «билд на выжившего с фонариком». Если назвать перк, сборки идут
+            от лучшего совпадения к худшему. Работает локально на данных сайта,
+            без внешних API и ключей.
+          </p>
+        </form>
+        <div class="ai-status" id="aiStatus" role="status" aria-live="polite"></div>
+        <div class="build-grid ai-results" id="aiResults"></div>
+      </div>
+    </section>
+
+    <!-- BUILDER -->
+    <section class="section" id="builder">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Конструктор</p>
+          <h2>Собери <span class="grad-text">свой билд</span></h2>
+        </div>
+        <p class="section-lead">
+          Выбери сторону, предмет или маньяка и ровно три перка. Конструктор
+          проверит Winded, личные перки и принадлежность стороны, а затем
+          покажет карточку с синергией и тактикой.
+        </p>
+      </div>
+
+      <div class="builder-shell">
+        <div class="builder-panel">
+          <div class="builder-top">
+            <div class="seg builder-side" id="builderSide" role="group" aria-label="Сторона билда">
+              <button class="seg-btn is-active" data-builder-side="survivor" type="button">Выживший</button>
+              <button class="seg-btn" data-builder-side="killer" type="button">Маньяк</button>
+            </div>
+            <button class="btn btn-ghost btn-sm" id="builderRandom" type="button">Случайный билд</button>
+          </div>
+
+          <form class="builder-form" id="builderForm">
+            <label class="builder-field" for="builderName">
+              <span>Название билда <small>необязательно</small></span>
+              <input id="builderName" type="text" maxlength="48" autocomplete="off"
+                placeholder="Например: Мой анти-хил" />
+            </label>
+
+            <div class="builder-fields" id="builderSurvivorFields">
+              <label class="builder-field" for="builderItem">
+                <span>Предмет из магазина</span>
+                <select id="builderItem"></select>
+              </label>
+            </div>
+
+            <div class="builder-fields builder-killer-fields" id="builderKillerFields" hidden>
+              <label class="builder-field" for="builderKiller">
+                <span>Маньяк</span>
+                <select id="builderKiller"></select>
+              </label>
+              <label class="builder-field" for="builderRole">
+                <span>Роль</span>
+                <select id="builderRole"></select>
+              </label>
+            </div>
+
+            <div class="builder-slots-wrap">
+              <span class="builder-label">Перки <small>ровно 3</small></span>
+              <div class="builder-slots" id="builderSlots"></div>
+            </div>
+
+            <div class="builder-status" id="builderStatus" role="status" aria-live="polite"></div>
+
+            <div class="builder-actions">
+              <button class="btn btn-primary" id="builderSave" type="submit">Сохранить</button>
+              <button class="btn btn-ghost" id="builderShare" type="button">Поделиться</button>
+              <button class="btn btn-ghost" id="builderReset" type="button">Сбросить</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="builder-preview">
+          <span class="builder-label">Предпросмотр</span>
+          <div class="builder-preview-card" id="builderPreview"></div>
+        </div>
+      </div>
+
+      <div class="builder-saved">
+        <div class="builder-saved-head">
+          <h3>Сохранённые билды <span id="builderSavedCount">0</span></h3>
+          <button class="link-btn" id="builderClearSaved" type="button" hidden>Очистить всё</button>
+        </div>
+        <div class="builder-saved-list" id="builderSavedList" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- BUILDS -->
+    <section class="section" id="builds">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Мета</p>
+          <h2>Готовые <span class="grad-text">сборки</span></h2>
+        </div>
+        <p class="section-lead">
+          Десять сборок выживших под разные стили игры и <b>45 билдов маньяков</b>:
+          у каждого убийцы собраны все пять архетипов — от чистой погони до анти-хила.
+        </p>
+      </div>
+
+      <div class="build-group">
+        <div class="build-group-head">
+          <h3>Выжившие <span>10 сборок</span></h3>
+          <p>Ровно 1 предмет из магазина и 3 перка в каждой сборке. Открывай карточку, чтобы увидеть синергию и тактику по фазам матча.</p>
+        </div>
+        <p class="build-note">
+          <span class="mini-ico">i</span>
+          Quick Recovery, Great Collapse, Break Free, Evasive Manoeuvre, Perfect Landing
+          и Heads Up дают «Усталость» (Winded), поэтому в одной сборке не больше одного такого перка.
+        </p>
+        <div class="build-grid" id="buildGrid"></div>
+      </div>
+
+      <div class="build-group" id="killer-builds">
+        <div class="build-group-head">
+          <div>
+            <h3>Маньяки <span>45 билдов</span></h3>
+            <p>Все 9 убийц × 5 архетипов. Переключай роль и открывай перки по клику.</p>
+          </div>
+          <div class="build-role-tabs" id="buildRoleTabs" role="group" aria-label="Архетип сборки"></div>
+        </div>
+        <p class="build-note">
+          <span class="mini-ico">i</span>
+          Личные перки доступны только своему маньяку. В сборках других убийц они заменены
+          на общие перки той же роли — например, «Игра с едой» остаётся у Сталкера.
+        </p>
+        <div class="build-grid" id="killerBuildGrid"></div>
+      </div>
+    </section>
+
+    <!-- KILLERS -->
+    <section class="section section-alt" id="killers">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Справочник</p>
+          <h2>Убийцы и их <span class="grad-text">радиус</span></h2>
+        </div>
+        <p class="section-lead">
+          Радиус намерения — дистанция, на которой игра предупреждает о маньяке.
+          Чем он меньше, тем позже вы его услышите.
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="killer-table">
+          <thead>
+            <tr>
+              <th>Убийца</th>
+              <th>Цена, шипы</th>
+              <th>Скорость</th>
+              <th>Радиус</th>
+              <th>Способности</th>
+              <th>Личные перки</th>
+            </tr>
+          </thead>
+          <tbody id="killerBody"></tbody>
+        </table>
+      </div>
+      <p class="table-note">
+        Всего на покупку всех маньяков нужно <b>79 000 шипов</b>. У Slasher радиус 90,
+        но у Stalker в режиме стойки он равен 0 — предупреждения не будет вовсе.
+        У каждого маньяка есть <b>3 личных перка</b> — они открываются вместе с ним
+        и доступны только ему.
+      </p>
+    </section>
+
+    <!-- CHANGELOG -->
+    <section class="section" id="changelog">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">История обновлений</p>
+          <h2>Что <span class="grad-text">бафнули и дебафнули</span></h2>
+        </div>
+        <p class="section-lead">
+          Отмечаем подтверждённые изменения из патчноутов: цифры, тиры и
+          новые перки. Пока записей нет — значит, данные каталога не менялись.
+        </p>
+      </div>
+      <div class="changelog-list" id="changelogList" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">META <b>DISTRICT</b></span>
+        <p>Фан-сайт по Roblox-игре Violence District. Не связан с разработчиками.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.roblox.com/games/93978595733734/Violence-District" target="_blank" rel="noopener">Официальная страница игры ↗</a>
+        <a href="#perks">Каталог перков</a>
+        <a href="#tiers">Тир-лист</a>
+        <a href="#builder">Конструктор билдов</a>
+        <a href="#changelog">История обновлений</a>
+      </div>
+      <p class="footer-copy">Данные собраны из гайдов сообщества · 2026 · Изображения — фан-вики Violence District (Fandom)</p>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal" id="perkModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="document">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Закрыть">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
